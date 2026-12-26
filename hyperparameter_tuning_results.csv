@@ -1,0 +1,19 @@
+params,mean_test_score,std_test_score,rank_test_score
+"{'model__max_depth': None, 'model__min_samples_split': 2, 'model__n_estimators': 50}",0.22910256410256408,0.07205493192689963,1
+"{'model__max_depth': None, 'model__min_samples_split': 2, 'model__n_estimators': 100}",0.2241025641025641,0.0768820403360417,2
+"{'model__max_depth': None, 'model__min_samples_split': 5, 'model__n_estimators': 100}",0.21910256410256412,0.06874521081878647,3
+"{'model__max_depth': None, 'model__min_samples_split': 5, 'model__n_estimators': 200}",0.218974358974359,0.08675007365657642,4
+"{'model__max_depth': None, 'model__min_samples_split': 2, 'model__n_estimators': 200}",0.21397435897435896,0.07416464438880264,5
+"{'model__max_depth': None, 'model__min_samples_split': 5, 'model__n_estimators': 50}",0.20884615384615385,0.06814967863625516,6
+"{'model__max_depth': 10, 'model__min_samples_split': 5, 'model__n_estimators': 50}",0.06653846153846153,0.06615235537974418,7
+"{'model__max_depth': 10, 'model__min_samples_split': 5, 'model__n_estimators': 200}",0.06615384615384615,0.03426316530972321,8
+"{'model__max_depth': 10, 'model__min_samples_split': 5, 'model__n_estimators': 100}",0.061153846153846156,0.052691527849990635,9
+"{'model__max_depth': 10, 'model__min_samples_split': 2, 'model__n_estimators': 50}",0.056025641025641025,0.018788066770997303,10
+"{'model__max_depth': 10, 'model__min_samples_split': 2, 'model__n_estimators': 100}",0.056025641025641025,0.037482408760236154,10
+"{'model__max_depth': 10, 'model__min_samples_split': 2, 'model__n_estimators': 200}",0.050897435897435894,0.022513054142821377,12
+"{'model__max_depth': 5, 'model__min_samples_split': 5, 'model__n_estimators': 100}",0.010256410256410256,0.020512820512820513,13
+"{'model__max_depth': 5, 'model__min_samples_split': 2, 'model__n_estimators': 100}",0.010256410256410256,0.020512820512820513,13
+"{'model__max_depth': 5, 'model__min_samples_split': 2, 'model__n_estimators': 200}",0.005128205128205128,0.010256410256410256,15
+"{'model__max_depth': 5, 'model__min_samples_split': 5, 'model__n_estimators': 200}",0.005128205128205128,0.010256410256410256,15
+"{'model__max_depth': 5, 'model__min_samples_split': 5, 'model__n_estimators': 50}",0.005128205128205128,0.010256410256410256,15
+"{'model__max_depth': 5, 'model__min_samples_split': 2, 'model__n_estimators': 50}",0.0,0.0,18

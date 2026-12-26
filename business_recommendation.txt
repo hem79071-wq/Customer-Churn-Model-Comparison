@@ -1,0 +1,21 @@
+
+BUSINESS RECOMMENDATION
+
+The model selected for customer churn prediction
+is Logistic Regression based on test-set recall.
+
+Precision: 0.6098
+Recall: 0.5102
+F1 Score: 0.5556
+ROC-AUC: 0.7816
+
+The retention team can use churn predictions
+to identify customers who may leave the company.
+
+Higher recall helps identify more potential
+churn customers, while precision helps control
+unnecessary retention campaigns.
+
+The final deployment decision should also
+consider cross-validation performance and
+business campaign costs.
